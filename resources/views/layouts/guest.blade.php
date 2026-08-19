@@ -18,7 +18,7 @@
 
 <body class="bg-primary-800">
     <div class="d-flex align-items-center justify-content-center" style="min-height: 100vh;">
-        <div class="card shadow-sm" style="width: 100%; max-width: 480px; border-radius:30px; background-color: #633b00; border: 1px solid #6f6f6f;">
+        <div class="card shadow-sm" style="width: 100%; max-width: 480px; border-radius:30px; background-color: #20006671; border: 1px solid #6f6f6f;">
             <div class="card-body p-4">
                 @yield('contenu')
             </div>
