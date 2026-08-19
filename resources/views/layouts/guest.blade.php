@@ -9,7 +9,7 @@
 </head>
 <style>
     body {
-        background: linear-gradient(45deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        background: linear-gradient(45deg, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.7)),
         url("{{ asset('images/fond.avif') }}");
         background-size: cover;
         background-position: center;
